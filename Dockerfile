@@ -8,8 +8,6 @@ COPY requirements.txt ./
 RUN pip install --no-cache-dir -r requirements.txt
 
 # copy main files into working directory
-COPY run.py manifest.json $FLYWHEEL/
-COPY fw_move_session_to_proj ${FLYWHEEL}/fw_move_session_to_proj 
 COPY ./ $FLYWHEEL/
 
 # start the pipeline

@@ -1,12 +1,8 @@
 import logging
-import zipfile
-import os
-import shutil
 import json
 
 from flywheel_gear_toolkit import GearToolkitContext
 import flywheel
-from .run_level import get_analysis_run_level_and_hierarchy
 
 log = logging.getLogger(__name__)
 
