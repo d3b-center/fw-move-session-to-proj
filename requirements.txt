@@ -1,3 +1,5 @@
+# Direct dependencies: flywheel-gear-toolkit, flywheel-sdk.
+# Everything else is their resolved dependency set (pip freeze on Python 3.12).
 anyio==4.16.0
 attrs==26.1.0
 certifi==2026.11.20
